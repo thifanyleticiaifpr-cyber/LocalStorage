@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cadastro de Alunos</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <h1> Cadastre-se! </h1> <!--título da página-->
+    <div id="form"><!--div é uma divisão da página-->
+      <form id="formcadastro"><!--form é o formulário onde o usuário preenche os dados-->
+        <label for="nome">Nome:</label> <!--label é basicamente o texto que aparece na tela-->
+        <input type="text" id="nome" required /> <br /> <!--input é onde o usuario digita a informação-->
+        <br />
+        <label for="idade">Idade:</label> <!--label é basicamente o texto que aparece na tela-->
+        <input type="number" id="idade" required /> <br /> <!--input é onde o usuario digita a informação-->
+        <br />
+        <button type="submit">Cadastrar</button> 
+        <!--submit - ao clicar, envia o formulário completo-->
+      </form>
+    </div>
+    <h2>Lista de Alunos</h2>
+    <div id="lista">
+      <ul id="output"></ul>
+      <script type="text/javascript" src="js/script.js"></script>
+    </div>
+
+   <!--<h3>Lista Músicas</h3>
+    <div id="form">
+   //     <form if="formMusica">
+   //         <label for="nomeMusica">Digite o nome da musica: </label>
+    //        <input type="text" id="musica" required /> <br /> //usa o required para obrigar o usuario a preeencher o campo
+    //       <br />
+    //        <button type="submit">Cadastrar Música
+   //         </button>
+     //   </form>
+       -->
+    </div>
+  </body>
+</html>
